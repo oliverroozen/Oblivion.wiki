@@ -2,7 +2,7 @@ Here you can find all the information on the specific commands that the bot uses
 
 ##Command List
 - `>` _Gives a small list of the most important commands (later on will be based on the most frequent commands you use)._
-- '>help' _Sends a message giving the sender information on how to use the bot._
+- `>help` _Sends a message giving the sender information on how to use the bot._
 
 
 
